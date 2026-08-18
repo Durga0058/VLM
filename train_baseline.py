@@ -1,4 +1,3 @@
-cat << 'EOF' > train_baseline.py
 import torch
 from torch.utils.data import DataLoader
 from dataset import CustomDroneDataset
@@ -41,3 +40,4 @@ def train_baseline(drone_policy, epochs=2, lr=1e-4):
 if __name__ == "__main__":
     print("train_baseline.py loaded successfully.")
 EOF
+
