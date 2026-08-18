@@ -1,8 +1,10 @@
-cat << 'EOF' > dataset.py
 import torch
 from torch.utils.data import Dataset
 
 class CustomDroneDataset(Dataset):
+    """
+    Dataset loader matching real-time VLM robotic policy inference structure.
+    """
     def __init__(self, num_samples=16):
         self.num_samples = num_samples
 
@@ -15,6 +17,6 @@ class CustomDroneDataset(Dataset):
             "state": torch.randn(6),
             "tokens": torch.randint(0, 1000, (10,)),
             "attention_mask": torch.ones(10, dtype=torch.long),
-            "action": torch.randn(4)
+            "action": torch.randn(4)  # 4D Action space (x, y, z, yaw)
         }
-EOF
+    
