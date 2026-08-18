@@ -1,5 +1,5 @@
 cat << 'EOF' > README.md
-# 🛸 VLM Drone Control
+# 🛸 VLM 
 
 **VLM Drone Control** is a modular open-source library designed for fine-tuning Vision-Language Models (VLMs) on continuous robotic action spaces. It supports both **Direct Action Regression** and **Conditioned Diffusion Action Heads**.
 
