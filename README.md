@@ -1,9 +1,9 @@
 cat << 'EOF' > README.md
 # 🛸 VLM 
 
-**VLM Drone Control** is a modular open-source library designed for fine-tuning Vision-Language Models (VLMs) on continuous robotic action spaces. It supports both **Direct Action Regression** and **Conditioned Diffusion Action Heads**.
+**VLM** is a modular open-source library designed for fine-tuning Vision-Language Models (VLMs) on continuous robotic action spaces. It supports both **Direct Action Regression** and **Conditioned Diffusion Action Heads**.
 
-VLM Drone Control offers three core components:
+VLM offers three core components:
 * **Baseline Fine-Tuning Pipeline**: Direct action regression minimizing MSE loss on continuous control vectors.
 * **Diffusion Denoising Head**: Score-based diffusion policy conditioned on VLM multi-modal context embeddings.
 * **Robotics Data Pipeline**: Standardized dataset loader handling visual feeds, low-level state telemetry, and natural language instructions.
@@ -12,7 +12,7 @@ VLM Drone Control offers three core components:
 
 ## Installation
 
-We recommend installing VLM Drone Control in a virtual environment (`venv` or `conda`).
+We recommend installing VLM in a virtual environment (`venv` or `conda`).
 
 With `pip`:
 
