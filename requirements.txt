@@ -1,8 +1,6 @@
-cat << 'EOF' > requirements.txt
 torch>=2.0.0
 torchvision
 numpy
 transformers
 accelerate
 einops
-EOF
